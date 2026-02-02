@@ -31,25 +31,6 @@ This project is a basic simulation of an e-commerce website created to practice 
 4. **Choose Payment Method**: Select between Credit Card or PayPal.
 5. **Enter Delivery Information**: Enter your name and address to complete the shipment.
 
-### Example:
-```plaintext
-welcome to the E-commerce System
-1. Add Laptop to Basket
-2. Add Phone to Basket
-3. Checkout
-Choose an option: 1
-Choose an option: 3
-Customer: Ebrar
-Address: Ankara/Etimesgut Türkkuşu Kampüsü
-Delivery Status: Not Delivered
-Shipment delivered to Ankara/Etimesgut Türkkuşu Kampüsü
-
-welcome to the E-commerce System!
-1. Add Laptop to Basket
-2. Add Phone to Basket
-3. Checkout
-Choose an option: 4
-Invalid choice. Try again.
 
 
 
